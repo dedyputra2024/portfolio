@@ -1,0 +1,22 @@
+# Next.js
+.next/
+out/
+build/
+dist/
+
+# Dependencies
+node_modules/
+
+# Environment Variables
+.env
+.env*.local
+
+# Legacy backup
+_legacy_codeigniter/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
