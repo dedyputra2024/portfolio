@@ -13,7 +13,7 @@ export default function About() {
         <div className="md:col-span-8 space-y-4 text-sm sm:text-base text-zinc-300 leading-relaxed">
           <p>{PERSONAL_INFO.tagline}</p>
           <p className="text-zinc-400">
-            I enjoy working across the stack—from designing clean TypeScript and React interfaces to building Python FastAPI backends, vector search with pgvector, and reliable relational schemas. Most of my recent work is open source on GitHub.
+            From public-sector web administration and internal monitoring dashboards to open-source AI tooling, I care about writing clear, maintainable code and shipping interfaces that are accessible and straightforward to use.
           </p>
         </div>
       </div>

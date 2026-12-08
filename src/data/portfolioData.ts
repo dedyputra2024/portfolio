@@ -28,7 +28,7 @@ export const PERSONAL_INFO = {
   role: "AI & Full-Stack Developer",
   location: "Indonesia",
   tagline: "I build web applications, RAG pipelines, and multi-agent systems.",
-  bio: "I'm a software engineer focused on full-stack web development and applied AI systems. Lately I've been working with Next.js, TypeScript, Python, and Graph-RAG architectures—turning research ideas into reliable, maintainable software.",
+  bio: "I'm a software engineer focused on full-stack web development and applied AI systems. Lately I've been working with Next.js, TypeScript, Python, and Graph-RAG architectures to turn research ideas into reliable, maintainable software.",
   email: "dedy92041@gmail.com",
   github: "https://github.com/dedyputra2024",
   linkedin: "https://www.linkedin.com/in/dedy-saputra-07564635b",
@@ -88,6 +88,9 @@ export const EXPERIENCES: Experience[] = [
       "Handled computer hardware repairs, routine maintenance, software installation, and direct technical troubleshooting.",
     skills: ["Hardware Support", "Software Troubleshooting", "IT Support"],
   },
+];
+
+export const EDUCATION: Experience[] = [
   {
     period: "2026 — Present",
     role: "Master of Information Technology (M.IT.)",
@@ -132,7 +135,7 @@ export const PROJECTS: Project[] = [
   },
   {
     id: "paper-notes",
-    title: "paper-notes",
+    title: "Paper Notes",
     category: "Open Source",
     description:
       "Minimalist reading log and web viewer synced with GitHub Markdown notes across AI systems, retrieval, and data engineering.",
