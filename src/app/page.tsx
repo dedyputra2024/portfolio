@@ -6,12 +6,13 @@ import Projects from "@/components/Projects";
 import Experience from "@/components/Experience";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
-import { getPortfolioProjects } from "@/lib/githubProjects";
+import { PROJECTS } from "@/data/portfolioData";
 
 export const revalidate = 300;
 
 export default async function Home() {
-  const projects = await getPortfolioProjects();
+  // Temporarily cleared while resetting the project showcase
+  const projects = PROJECTS;
 
   return (
     <>

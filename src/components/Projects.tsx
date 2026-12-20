@@ -12,7 +12,12 @@ export default function Projects({ projects = PROJECTS }: { projects?: Project[]
           </h2>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+        {projects.length === 0 ? (
+          <div className="rounded-lg border border-dashed border-zinc-800 bg-zinc-950/40 p-6 text-xs font-mono text-zinc-400">
+            Projects are currently being updated. New work will be published here soon.
+          </div>
+        ) : (
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
           {projects.map((project) => (
             <article
               key={project.id}
@@ -80,7 +85,8 @@ export default function Projects({ projects = PROJECTS }: { projects?: Project[]
               </div>
             </article>
           ))}
-        </div>
+          </div>
+        )}
       </div>
     </section>
   );
